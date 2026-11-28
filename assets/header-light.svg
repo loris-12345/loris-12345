@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Loris Yaw – Business Information Technology">
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="14" fill="#f6f7f9" stroke="#e5e7eb"/>
+  <rect x="0" y="0" width="8" height="240" rx="4" fill="#1f4fd6"/>
+  <rect x="64" y="72" width="96" height="96" rx="21" fill="#1f4fd6"/>
+  <text x="112" y="137" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.5" fill="#ffffff">LY</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="196" y="96" font-size="15" font-weight="600" letter-spacing="1.6" fill="#1f4fd6">BUSINESS INFORMATION TECHNOLOGY</text>
+    <text x="194" y="146" font-size="46" font-weight="700" letter-spacing="-1" fill="#16181d">Loris Yaw</text>
+    <text x="196" y="182" font-size="21" fill="#5b616e">Business. Technology. Digital Innovation.</text>
+  </g>
+</svg>
